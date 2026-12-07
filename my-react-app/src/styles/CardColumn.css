@@ -27,8 +27,8 @@
 
 /* --- BASE COLORS --- */
 .card-column-0-color, 
-.card-jeopardy-0-color .modal-content { background-color: #f7a05d !important; }
-.card-column-0 button { background-color: #d17a45 !important; }
+.card-jeopardy-0-color .modal-content { background-color: #eadf79 !important; }
+.card-column-0 button { background-color: #eadf79 !important; }
 
 .card-column-1-color,
 .card-jeopardy-1-color .modal-content { background-color: #63d0a2 !important; }
@@ -39,8 +39,8 @@
 .card-column-2 button { background-color: #a463a8 !important; }
 
 .card-column-3-color,
-.card-jeopardy-3-color .modal-content { background-color: #6aade4 !important; }
-.card-column-3 button { background-color: #4a7fae !important; }
+.card-jeopardy-3-color .modal-content { background-color: #6db5ef !important; }
+.card-column-3 button { background-color: #6db5ef !important; }
 
 .card-column-4-color,
 .card-jeopardy-4-color .modal-content { background-color: #f1728b !important; }

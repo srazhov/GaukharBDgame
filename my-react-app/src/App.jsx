@@ -1,5 +1,4 @@
 import { useState } from "react";
-import reactLogo from "./assets/react.svg";
 import "./styles/App.css";
 import "./styles/CardColumn.css";
 import "./styles/CardModal.css";
@@ -25,8 +24,8 @@ function App() {
       <title>Lovely girls BD page!</title>
       <div className="vh-100 justify-content-center align-items-center p-4 d-grid">
         <div>
-          <h1 className="text-white fw-bold mb-4 text-center">
-            Gaukhar's Special Party!
+          <h1 className="text-black fw-bold mb-4 text-center">
+            Твой день
           </h1>
           {isGameStarted ? (
             <GameManagementContainer />
